@@ -56,7 +56,8 @@ b.  KCL:
 
 Calculation:
 
-a.   KVL: <img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 10 42 03 PM" src="https://github.com/user-attachments/assets/0a220724-ef1d-472a-8647-66ea4ed6b16d" />
+a.   KVL: <img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 10 41 33 PM" src="https://github.com/user-attachments/assets/4b4548e7-7b34-45cc-a367-72d5289569c2" />
+
 
   <img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 10 42 03 PM" src="https://github.com/user-attachments/assets/c162a887-485a-4c68-b1bb-7c1601668a0d" />
 
@@ -74,14 +75,14 @@ b.  KCL:<img width="1600" height="1182" alt="WhatsApp Image 2026-12-02 at 10 43 
 Tabulation:
 
 a.   KVL:
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 10 44 55 PM" src="https://github.com/user-attachments/assets/71a99b01-4fe4-4348-b16a-6b482e269562" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 10 45 29 PM" src="https://github.com/user-attachments/assets/23636755-b511-4b2f-92c7-49058e9a21aa" />
 
  
 
 
 b.  KCL:
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 10 45 29 PM" src="https://github.com/user-attachments/assets/23636755-b511-4b2f-92c7-49058e9a21aa" />
-
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 10 44 55 PM" src="https://github.com/user-attachments/assets/71a99b01-4fe4-4348-b16a-6b482e269562" />
 
 
 
