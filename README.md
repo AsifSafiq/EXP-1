@@ -1,4 +1,4 @@
-# EXP-1
+EXP-1
 EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
 AIM
 a.   To verify Kirchhoff’s Voltage Law (KVL) for the given circuit. 
@@ -44,19 +44,29 @@ CIRCUIT DIAGRAM:
 
 
 a.   KVL:
- 
+<img width="833" height="521" alt="Screenshot 2026-10-10 173704" src="https://github.com/user-attachments/assets/e055eb9d-7111-477b-b6fb-f652fc10d6fd" />
+
+
 
 
 b.  KCL:
- 
+<img width="957" height="465" alt="Screenshot 2026-10-10 173456" src="https://github.com/user-attachments/assets/eea44f1f-6810-4bc3-9d3b-9361c12f346e" />
+
+
 
 Calculation:
 
-a.   KVL:
+a.   KVL: <img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 10 42 03 PM" src="https://github.com/user-attachments/assets/0a220724-ef1d-472a-8647-66ea4ed6b16d" />
+
+  <img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 10 42 03 PM" src="https://github.com/user-attachments/assets/c162a887-485a-4c68-b1bb-7c1601668a0d" />
+
+
  
 
 
-b.  KCL:
+b.  KCL:<img width="1600" height="1182" alt="WhatsApp Image 2026-12-02 at 10 43 31 PM" src="https://github.com/user-attachments/assets/e3d2d4f9-bf96-497b-81eb-e23cac9c42b9" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 10 43 39 PM" src="https://github.com/user-attachments/assets/52e2d37a-3d57-482c-ba75-c3a6cd01cb53" />
 
 
 
@@ -64,10 +74,14 @@ b.  KCL:
 Tabulation:
 
 a.   KVL:
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 10 44 55 PM" src="https://github.com/user-attachments/assets/71a99b01-4fe4-4348-b16a-6b482e269562" />
+
  
 
 
 b.  KCL:
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-02 at 10 45 29 PM" src="https://github.com/user-attachments/assets/23636755-b511-4b2f-92c7-49058e9a21aa" />
+
 
 
 
